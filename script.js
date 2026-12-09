@@ -1,8 +1,8 @@
 {
     // ====== À REMPLIR ======
-    const EMAIL = "contact@exemple.fr";
-    const PHONE = "06 00 00 00 00";
-    const LINKEDIN = "https://www.linkedin.com/in/ton-profil";
+    const EMAIL = "kennyfair02@gmail.com";
+    const PHONE = "07 68 17 29 64";
+    const LINKEDIN = "https://www.linkedin.com/in/kenny-fairfort";
 
     // ====== PROJETS (du plus récent au plus ancien, lane 0 = main) ======
     const commits = [
